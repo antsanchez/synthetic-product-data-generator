@@ -5,7 +5,7 @@ This project houses a Jupyter Notebook designed to leverage the capabilities of 
 You can find an example of a dataset generated with this code. Its a synthetic dataset for a fishing eCommerce shop that can be found on Kaggle: [Synthetic Fishing Products Dataset](https://www.kaggle.com/datasets/asanchezdev/synthetic-fishing-products) and was generated using Mistral 7B locally.
 
 ## Author
-This project is developed by Antonio Sánchez. For more details about his work and projects, visit [asanchez.dev](https://asanchez.dev).
+This project is developed by Antonio Sánchez.
 
 ## Motivation
 The primary motivations behind this project include:
